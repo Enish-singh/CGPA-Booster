@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.vercel/
+
+.env
+.env.*
+*.local
+
+work/
+outputs/
+coverage/
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
